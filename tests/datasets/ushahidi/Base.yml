@@ -118,6 +118,11 @@ user_reset_tokens:
     user_id: 5
     reset_token: testresettoken2
     created: 1893477600
+  -
+    id: 3
+    user_id: 5
+    reset_token: testexpiredresettoken
+    created: 1420070400
 forms:
   -
     id: 1
